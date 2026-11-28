@@ -1,2 +1,0 @@
-# Louay-Hamila
-SmartPulse
